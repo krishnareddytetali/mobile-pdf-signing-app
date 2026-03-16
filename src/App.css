@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f3f6fb;
+}
+
+/* center layout */
+
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* main card */
+
+.card {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* title */
+
+.title {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* upload */
+
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  border: 2px dashed #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #fafafa;
+}
+
+/* hover */
+
+input[type="file"]:hover {
+  border-color: #4a90e2;
+}
+
+/* loading text */
+
+.loading {
+  margin-top: 15px;
+  color: #4a90e2;
+  font-weight: bold;
+}
+
+/* pdf viewer */
+
+iframe {
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+}
+
+/* mobile responsiveness */
+
+@media (max-width: 600px) {
+
+  .card {
+    padding: 15px;
+  }
+
+  iframe {
+    height: 400px;
+  }
+
+}
